@@ -1,0 +1,14 @@
+date,region,product,units,revenue,customer_type
+2026-01-03,East,Notebook,34,5100,school
+2026-01-05,West,Notebook,19,2850,retail
+2026-01-07,South,Tablet,11,3300,retail
+2026-01-10,North,Laptop,8,9600,enterprise
+2026-01-11,East,Tablet,17,5100,school
+2026-01-13,West,Laptop,5,6000,enterprise
+2026-01-14,South,Notebook,27,4050,school
+2026-01-17,North,Tablet,14,4200,retail
+2026-01-20,East,Laptop,9,10800,enterprise
+2026-01-21,West,Tablet,18,5400,retail
+2026-01-24,South,Laptop,7,8400,enterprise
+2026-01-26,North,Notebook,22,3300,school
+
